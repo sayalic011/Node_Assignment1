@@ -1,0 +1,100 @@
+NODE Project
+
+user-department-app/
+│
+├── src/
+│   ├── config/
+│   │   └── db.js
+│   │
+│   ├── models/
+│   │   ├── index.js
+│   │   ├── user.model.js
+│   │   └── department.model.js
+│   │
+│   ├── controllers/
+│   │   ├── user.controller.js
+│   │   └── department.controller.js
+│   │
+│   ├── routes/
+│   │   ├── user.routes.js
+│   │   └── department.routes.js
+│   │
+│   └── app.js
+│
+├── .env
+└── package.json
+-------------------------------------------------------
+
+1) Base URL - http://localhost:3000
+
+2) Authentication APIs
+   POST   /api/auth/register
+   POST   /api/auth/login
+
+3) User APIs
+   POST   /api/users
+   GET    /api/users
+   GET    /api/users/:id
+   PUT    /api/users/:id
+   DELETE /api/users/:id
+
+4) Department APIs
+   POST   /api/departments
+   GET    /api/departments
+   GET    /api/departments/:id
+   PUT    /api/departments/:id
+   DELETE /api/departments/:id
+
+5) Job Role APIs
+   POST   /api/job-roles
+   GET    /api/job-roles
+   GET    /api/job-roles/:id
+   PUT    /api/job-roles/:id
+   DELETE /api/job-roles/:id
+
+6) Salary APIs 
+   POST   /api/salaries
+   GET    /api/salaries
+   GET    /api/salaries/:id
+   PUT    /api/salaries/:id
+   DELETE /api/salaries/:id
+
+
+--------------------------------------------------------
+
+src
+ ├── app.js
+ ├── config
+ │    └── db.js
+ ├── models
+ │    ├── User.js
+ │    ├── Department.js
+ │    ├── Role.js        🆕
+ │    └── Salary.js      🆕
+ ├── controllers
+ │    ├── userController.js
+ │    ├── departmentController.js
+ │    ├── authController.js   🆕
+ │    └── salaryController.js 🆕
+ ├── routes
+ │    ├── userRoutes.js
+ │    ├── departmentRoutes.js
+ │    ├── authRoutes.js   🆕
+ │    └── salaryRoutes.js 🆕
+ ├── middlewares
+ │    ├── authMiddleware.js   🆕
+ │    └── roleMiddleware.js   🆕
+ └── utils
+      └── jwt.js              🆕
+-------------------------------------------
+
+Department
+ └── JobRole
+      └── Salary
+
+Role (Auth)
+ └── User
+
+User
+ └── Department
+
